@@ -1,26 +1,35 @@
-<h1 align="center">Hi 👋, I'm byhas</h1>
-<h3 align="center">A passionate AI developer</h3>
+# Byhas Dayoub
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=byhas" alt="byhas" /></a> </p>
+**AI & Machine Learning | Python | Telecommunications Engineering**
 
-- 🌱 I’m currently learning **AI and python**
+Based in Halle (Saale), Germany. Engineering graduate with practical IT infrastructure and telecommunications experience, interested in applied machine learning and data analysis.
 
-- 💬 Ask me about **python, tensorflow**
+## Technical focus
 
-- 📫 How to reach me **byhasdayoub@gmail.com**
+- Python, NumPy, Pandas, scikit-learn
+- PyTorch, TensorFlow, OpenCV
+- Linux, Git, Django, MATLAB
+- Network simulation and telecommunications
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/byhas dayoub" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="byhas dayoub" height="30" width="40" /></a>
-<a href="https://kaggle.com/byhas dayoub" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="byhas dayoub" height="30" width="40" /></a>
-<a href="https://fb.com/byhas dayoub" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="byhas dayoub" height="30" width="40" /></a>
-</p>
+## Selected existing repositories
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+| Project | Focus |
+|---|---|
+| [Image Classification](https://github.com/Byhas/Image-Classification-Model-) | Computer vision |
+| [Arabic Text Processing](https://github.com/Byhas/Arabic-text-processing-with-fasttext-and-nltk) | NLP |
+| [Student Chatbot](https://github.com/Byhas/StudentChatbott) | Conversational AI |
+| [ALOHA / Slotted ALOHA](https://github.com/Byhas/Aloha-Slotted-aloha) | Network simulation |
+| [Geodata](https://github.com/Byhas/geodata) | Data processing |
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=byhas&show_icons=true&locale=en&layout=compact" alt="byhas" /></p>
+## Portfolio roadmap
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=byhas&show_icons=true&locale=en" alt="byhas" /></p>
+- [ ] Review and document existing projects
+- [ ] Network anomaly detection using synthetic telemetry
+- [ ] 5G performance analytics
+- [ ] German-language document retrieval assistant
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=byhas&" alt="byhas" /></p>
+## Career interests
+
+Open to junior technical roles, internships and part-time opportunities in Germany.
+
+[Explore all repositories](https://github.com/Byhas?tab=repositories)
