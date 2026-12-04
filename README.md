@@ -43,14 +43,17 @@ Engineering graduate with practical IT infrastructure and telecommunications exp
 
 | Repository | Focus |
 | --- | --- |
+| [Network anomaly detection](https://github.com/Byhas/byhas/tree/main/projects/network-anomaly-detection) | Isolation Forest on synthetic telemetry; holdout evaluation |
+| [5G performance analytics](https://github.com/Byhas/byhas/tree/main/projects/5g-performance-analytics) | Synthetic cell KPIs and CSV reporting |
 | [ALOHA / Slotted ALOHA](https://github.com/Byhas/Aloha-Slotted-aloha) | Network simulation |
 
 </details>
 
 ## Portfolio roadmap
 
-- [ ] Network anomaly detection using synthetic telemetry
-- [ ] 5G performance analytics
+- [x] Initial network anomaly detection prototype
+- [ ] Validate anomaly detection under distribution shift
+- [x] Initial 5G performance analytics prototype
 - [ ] German-language document retrieval assistant
 - [ ] Review and document existing projects
 
