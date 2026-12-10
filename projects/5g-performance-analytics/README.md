@@ -9,4 +9,16 @@ python -m pip install numpy pandas
 python analyze.py
 ```
 
-Outputs a per-cell summary and `synthetic_kpis.csv`. Next: interactive dashboard, tests and more realistic traffic patterns. Initial script not yet execution-tested.
+Outputs a per-cell summary and `synthetic_kpis.csv`. The dashboard provides cell and hour filters, KPI cards, trends, utilization and CSV export.
+
+## Dashboard and tests
+
+Run from this project directory:
+
+```sh
+python -m pip install -r requirements-dashboard.txt
+python -m pytest -q
+python -m streamlit run dashboard.py
+```
+
+The dashboard is a local demo, not a live network monitor. Thresholds are illustrative, not validated fault detection.
